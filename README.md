@@ -169,7 +169,7 @@ If you find CvLoss useful in your research, please cite our paper:
 ```bibtex
 @inproceedings{ding2026cvloss,
   title     = {Multivariate Time Series Forecasting needs Cross Variable Loss},
-  author    = {Ding, Kuiye and Hu, Yifan and Wang, Hanchen and Xue, Hao},
+  author    = {Ding, Kuiye and Hu, Yifan and Xue, Hao and Wang, Hanchen},
   booktitle = {Advances in Neural Information Processing Systems},
   year      = {2026},
   url       = {https://arxiv.org/abs/2608.05742}
