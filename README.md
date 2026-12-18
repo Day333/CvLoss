@@ -172,7 +172,7 @@ If you find CvLoss useful in your research, please cite our paper:
   author    = {Ding, Kuiye and Hu, Yifan and Xue, Hao and Wang, Hanchen},
   booktitle = {Advances in Neural Information Processing Systems},
   year      = {2026},
-  url       = {https://arxiv.org/abs/2608.05742}
+  url       = {https://openreview.net/forum?id=fqMFvZ68kr}
 }
 ```
 
